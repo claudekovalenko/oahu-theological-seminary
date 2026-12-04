@@ -23,6 +23,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
+      <head>
+        {/* Review notes (Kovalenko Creatives): only shows for people who open the site from the project portal */}
+        <script src="https://kovalenko-creatives.pages.dev/notes.js" async />
+      </head>
       <body className="flex min-h-full flex-col">
         <SiteHeader />
         <main className="flex-1">{children}</main>
